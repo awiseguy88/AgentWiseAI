@@ -1,0 +1,47 @@
+{
+  "experiment": "erdos-gyarfas-p13-4or8",
+  "result_label": "calculated",
+  "verdict": "inconclusive",
+  "config": {
+    "time_budget_seconds_per_search": 20.0,
+    "max_n": 8,
+    "min_n": 4,
+    "min_degree": 3
+  },
+  "baseline_P12": {
+    "t": 12,
+    "counterexamples": 0,
+    "candidates": 697615,
+    "p_t_free": 697615,
+    "timed_out": true,
+    "elapsed_seconds": 30.225469026947394,
+    "n_searched": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "primary_P13": {
+    "t": 13,
+    "counterexamples": 0,
+    "candidates": 690734,
+    "p_t_free": 690734,
+    "timed_out": true,
+    "elapsed_seconds": 31.180811689933762,
+    "n_searched": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "verification": {},
+  "tool_versions": {
+    "python": "3.12.3",
+    "networkx": "3.7"
+  },
+  "seed": "deterministic (no randomness; lexicographic edge order)"
+}

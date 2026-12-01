@@ -1,0 +1,14 @@
+=== Erdos-Gyarfas 13-free (4-or-8) counterexample search ===
+time_budget_seconds=20.0 max_n=8 min_n=4 min_degree=3
+=== search n=4, t=13 ===
+n=4: leaves=1 candidates=1 p_t_free=1 ce=0 timeout=False elapsed=0.0s
+=== search n=5, t=13 ===
+n=5: leaves=26 candidates=26 p_t_free=26 ce=0 timeout=False elapsed=0.0s
+=== search n=6, t=13 ===
+n=6: leaves=1858 candidates=1858 p_t_free=1858 ce=0 timeout=False elapsed=0.1s
+=== search n=7, t=13 ===
+n=7: leaves=236926 candidates=236926 p_t_free=236926 ce=0 timeout=False elapsed=11.1s
+=== search n=8, t=13 ===
+TIMEOUT at edge index 28/28 (n=8)
+n=8: leaves=451923 candidates=451923 p_t_free=451923 ce=0 timeout=True elapsed=20.0s
+=== t=13 summary: leaves=690734 candidates=690734 p_t_free=690734 counterexamples=0 timed_out=True elapsed=31.2s ===

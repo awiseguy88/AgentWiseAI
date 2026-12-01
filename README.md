@@ -59,6 +59,12 @@ This repository collects focused open-source tools that help AI engineers and ag
 | MCP Tool-Call Truth Monitor | `mcp-tool-truth-monitor/` | Local-first CLI plus offline HTML app that ingests agent/MCP traces, matches each tool result to the agent's later claim, flags mismatches, and exports replayable fixtures and HTML/JSON reports. | Open [PR #91](https://github.com/awiseguy88/AgentWiseAI/pull/91) |
 | Agent Output Quality Sentinel | `agent-output-quality-sentinel/` | Local-first web app (Express + static UI) that imports agent transcripts, computes per-turn quality metrics (verbosity ratio, n-gram redundancy, step-signature repetition, claim density, code yield) plus a weighted slop score, renders a multi-screen dashboard, persists runs in SQLite, and exports HTML/JSON reports with a CI gate. | Open [PR #90](https://github.com/awiseguy88/AgentWiseAI/pull/90) |
 | Agent Decision Triage | `agent-decision-triage/` | Local Node.js/TypeScript web app plus CLI/webhook bridge for triaging decisions from parallel coding agents with a prioritized numbered inbox UI, deduplication, batch resolve, and SQLite-backed audit. | Open [PR #67](https://github.com/awiseguy88/AgentWiseAI/pull/67) |
+## Engineering Experiments
+
+| Experiment | Folder | What it tests | Status |
+| --- | --- | --- | --- |
+| Erdos-Gyarfas P_13-free (4-or-8) Counterexample Search | [`experiments/erdos-gyarfas-p13-4or8/`](experiments/erdos-gyarfas-p13-4or8/) | Backtracking search for a P_13-free graph with minimum degree ≥ 3 and no 4- or 8-cycle (Erdős problem #64, 4-or-8-specific P_13 case left open by Hegde et al. 2025). Result: 0 counterexamples within the searched bound (inconclusive). | In repo |
+
 New tools are added by the GitHub Agent in their own subfolders. The agent keeps this index updated as part of every build.
 
 ## About AaronWiseAI

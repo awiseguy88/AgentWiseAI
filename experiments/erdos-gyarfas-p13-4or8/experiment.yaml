@@ -1,0 +1,105 @@
+experiment: erdos-gyarfas-p13-4or8
+name: Erdos-Gyarfas P_13-free (4-or-8) Counterexample Search
+slug: erdos-gyarfas-p13-4or8
+issue: 223
+source: issue #223 (awiseguy88/AgentWiseAI)
+workflow: discovery
+createdAt: 2026-12-01T19:59:44.000Z
+
+# Signed hypothesis
+hypothesis: |
+  Every P_13-free graph (no induced path on 13 vertices) with minimum degree
+  >= 3 contains a cycle whose length is 4 or 8 — the 4-or-8-specific restricted
+  Erdos-Gyarfas statement (Erdos problem #64) for P_13-free graphs.
+
+  A single P_13-free, connected graph with minimum degree >= 3 that has NO
+  cycle of length 4 and NO cycle of length 8 is a COUNTEREXAMPLE, which would
+  falsify the conjecture for this restricted graph class.
+
+  Background: Hegde, Sandeep & Shashank, "Induced subgraph bounds for the
+  Erdos-Gyarfas conjecture", arXiv:2410.22842 (Feb 2025), prove the 4-or-8
+  specific statement for P_12-free graphs (Theorem 2, 4-8-cycles branch) and
+  the general power-of-2 statement for P_13-free graphs. The 4-or-8-specific
+  P_13 case is explicitly left as an open question in that paper.
+
+baseline: |
+  Reproduce the Hegde et al. P_12-free result: an exhaustive backtracking
+  search over connected P_12-free graphs with minimum degree >= 3 finds 0
+  graphs with empty {4,8} intersection with their cycle-length sets (the
+  published result). The baseline metric is the count of P_12-free graphs
+  examined whose {4,8}-cycle-length intersection is empty.
+
+metric: count_of_P13_free_graphs_with_no_4_and_no_8_cycle
+
+units:
+  n: number of vertices (dimensionless)
+  examined: count of P_t-free, min-degree>=3, connected graphs tested (dimensionless)
+  cycle_lengths: set of cycle lengths present in a graph (dimensionless)
+  counterexamples: count of graphs with no 4-cycle and no 8-cycle (dimensionless)
+
+threshold: |
+  PASS (conjecture HOLDS for this search): 0 P_13-free graphs (min degree >= 3,
+  connected) examined contain no 4-cycle and no 8-cycle.
+  FAIL (conjecture FALSIFIED): >= 1 such graph found — a single verified
+  witness graph is a counterexample.
+  INCONCLUSIVE: search exceeds the time budget (~6h stop condition) without
+  completing a bound; partial bound reported.
+
+stop_condition: |
+  Stop when both the P_12 baseline and the P_13 primary search complete within
+  the configured per-search time budget and the counterexample count is
+  evaluated; OR if runtime exceeds the time budget (default: a small bound for
+  a clean-checkout reproduction; the formal stop condition is 2x the P_12
+  budget, ~6h) without completion, in which case report INCONCLUSIVE and
+  publish the partial examined-graph bound.
+
+# Assumptions
+assumptions:
+  - The backtracking / canonical-augmentation search over graphs with minimum
+    degree >= 3 is correct (cross-checked against an independent cycle-spectrum
+    tool, networkx).
+  - Connectivity is required (a disconnected counterexample can be decomposed
+    into components; at least one component would itself be a counterexample,
+    so restricting to connected graphs preserves completeness of the search).
+  - Minimum degree >= 3 is part of the conjecture's hypothesis; graphs with a
+    vertex of degree <= 2 cannot be counterexamples (a degree-1 vertex is a
+    leaf, degree-2 vertices can be suppressed, yielding a smaller
+    counterexample or a 4/8 cycle).
+  - The search is over simple undirected graphs.
+
+# Failure mode
+most_likely_failure_mode: |
+  Search explosion / OOM at P_13: the number of P_t-free graphs grows
+  combinatorially with n, and Hegde et al.'s own P_14 run OOM'd. The search
+  will likely not complete exhaustively for all P_13-free graphs within the
+  time budget, yielding an INCONCLUSIVE result with a partial bound rather
+  than a definitive 0 or >= 1. A counterexample, if one exists at small n,
+  would be found first.
+
+# Tools
+tools:
+  - python3 (standard library)
+  - networkx (independent cycle-spectrum / P_t-free verification)
+expected_runtime: "seconds (bounded search); formal stop condition ~6h"
+
+# Artifacts
+artifacts:
+  - sources.md
+  - experiment.yaml
+  - run.py
+  - test_smoke.py
+  - results/search_p12.log
+  - results/search_p13.log
+  - results/tool_versions.txt
+  - results/seeds.txt
+  - results/summary.json
+  - results/witness_p13.json (only if a counterexample is found)
+  - report.md
+  - run command: python3 experiments/erdos-gyarfas-p13-4or8/run.py
+  - smoke test: python3 experiments/erdos-gyarfas-p13-4or8/test_smoke.py
+
+# Result label
+result_label: calculated
+
+# Verdict (filled after run)
+verdict: inconclusive

@@ -14,7 +14,7 @@ def main():
     run_py = os.path.join(base, "simulate.py")
     outdir = os.path.join(base, "results_smoke")
 
-    # Minimal run: small N, fewer seeds, just ε=0.1 for speed.
+    # Minimal run: small N, fewer seeds, just epsilon=0.1 for speed.
     cmd = [
         sys.executable, run_py,
         "--epsilons", "0.0,0.1",
@@ -45,21 +45,21 @@ def main():
 
     checks = []
 
-    # 1. control case ε=0 has exactly 4 points
+    # 1. control case epsilon=0 has exactly 4 points
     ctrl = summary["per_epsilon"]["0.0"]
-    checks.append(("Control ε=0 has 4 points", ctrl["n_points"] == 4))
-    checks.append(("Control ε=0 indices 1/3", ctrl["index_counts"]["1"] == 1 and ctrl["index_counts"]["2"] == 3))
-    checks.append(("Control ε=0 all non-degenerate", ctrl["all_non_degenerate"]))
-    checks.append(("Control ε=0 PASS", ctrl["verdict"] == "PASS"))
+    checks.append(("Control epsilon=0 has 4 points", ctrl["n_points"] == 4))
+    checks.append(("Control epsilon=0 indices 1/3", ctrl["index_counts"]["1"] == 1 and ctrl["index_counts"]["2"] == 3))
+    checks.append(("Control epsilon=0 all non-degenerate", ctrl["all_non_degenerate"]))
+    checks.append(("Control epsilon=0 PASS", ctrl["verdict"] == "PASS"))
 
-    # 2. ε=0.1 has >= 24 points
+    # 2. epsilon=0.1 has >= 24 points
     e1 = summary["per_epsilon"]["0.1"]
-    checks.append(("ε=0.1 has >= 24 points", e1["n_points"] >= 24))
-    checks.append(("ε=0.1 indices 10/14", e1["index_counts"]["1"] == 10 and e1["index_counts"]["2"] == 14))
-    checks.append(("ε=0.1 all non-degenerate", e1["all_non_degenerate"]))
-    checks.append(("ε=0.1 min|λ| > 1e-8", e1["min_abs_lambda"] > 1e-8))
-    checks.append(("ε=0.1 no degenerate stop", not e1["any_degenerate_stop"]))
-    checks.append(("ε=0.1 PASS", e1["verdict"] == "PASS"))
+    checks.append(("epsilon=0.1 has >= 24 points", e1["n_points"] >= 24))
+    checks.append(("epsilon=0.1 indices 10/14", e1["index_counts"]["1"] == 10 and e1["index_counts"]["2"] == 14))
+    checks.append(("epsilon=0.1 all non-degenerate", e1["all_non_degenerate"]))
+    checks.append(("epsilon=0.1 min|lambda| > 1e-8", e1["min_abs_lambda"] > 1e-8))
+    checks.append(("epsilon=0.1 no degenerate stop", not e1["any_degenerate_stop"]))
+    checks.append(("epsilon=0.1 PASS", e1["verdict"] == "PASS"))
 
     # 3. overall verdict PASS
     checks.append(("Overall verdict PASS", summary["overall_verdict"] == "PASS"))
@@ -74,11 +74,11 @@ def main():
                        "degenerate_stop", "grad_norm"]
     checks.append(("CSV header matches", header == expected_header))
 
-    # 5. Result labels: ε=0 is "calculated", ε>0 is "simulated"
+    # 5. Result labels: epsilon=0 is "calculated", epsilon>0 is "simulated"
     labels_eps0 = set(r["label"] for r in data["0.0"])
     labels_eps1 = set(r["label"] for r in data["0.1"])
-    checks.append(("ε=0 label calculated", labels_eps0 == {"calculated"}))
-    checks.append(("ε=0.1 label simulated", labels_eps1 == {"simulated"}))
+    checks.append(("epsilon=0 label calculated", labels_eps0 == {"calculated"}))
+    checks.append(("epsilon=0.1 label simulated", labels_eps1 == {"simulated"}))
 
     # 6. Gradient norm small at all solutions
     all_grads = []
@@ -94,7 +94,7 @@ def main():
             all_indices.append(r["morse_index"])
     checks.append(("All Morse indices 1 or 2", all(i in (1, 2) for i in all_indices)))
 
-    # 8. Hessian trace ≈ 0 at all points (harmonic potential)
+    # 8. Hessian trace approximately 0 at all points (harmonic potential)
     # (checked implicitly via eigenvalues summing to ~0 in data)
 
     passed = 0

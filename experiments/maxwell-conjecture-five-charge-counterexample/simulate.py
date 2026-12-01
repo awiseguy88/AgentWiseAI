@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Maxwell Conjecture Counterexample — Five-Point-Charge Configuration.
+Maxwell Conjecture Counterexample - Five-Point-Charge Configuration.
 
 Reproduction: python3 experiments/maxwell-conjecture-five-charge-counterexample/simulate.py
 

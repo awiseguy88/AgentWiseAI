@@ -131,6 +131,14 @@ jobs:
           npm run build
           npm test
 
+      - name: CompressLab
+        working-directory: products/compresslab
+        run: |
+          npm ci
+          npm run typecheck
+          npm run build
+          npm test
+
       - name: CurveForge
         working-directory: products/curveforge
         run: |

@@ -61,6 +61,13 @@ This repository collects focused open-source tools that help AI engineers and ag
 | Agent Decision Triage | `agent-decision-triage/` | Local Node.js/TypeScript web app plus CLI/webhook bridge for triaging decisions from parallel coding agents with a prioritized numbered inbox UI, deduplication, batch resolve, and SQLite-backed audit. | Open [PR #67](https://github.com/awiseguy88/AgentWiseAI/pull/67) |
 New tools are added by the GitHub Agent in their own subfolders. The agent keeps this index updated as part of every build.
 
+## Experiments
+
+| Experiment | Folder | Description | Status |
+| --- | --- | --- | --- |
+| Maxwell Conjecture Counterexample | [`experiments/maxwell-conjecture-five-charge-counterexample/`](experiments/maxwell-conjecture-five-charge-counterexample/) | Numerical reproduction of the 5-charge electrostatic counterexample to Maxwell's conjecture (Arathoon, Ball & Kvalheim 2026): verifies ≥24 non-degenerate critical points with Morse indices 10/14. | In repo |
+| SIS Epidemic Threshold | [`experiments/sis-epidemic-threshold/`](experiments/sis-epidemic-threshold/) | Finite-size correction check for SIS epidemic threshold on random 3-regular graphs (Gillespie dynamics). | In repo |
+
 ## About AaronWiseAI
 
 Built by [AaronWiseAI](https://aaronwiseai.com/).

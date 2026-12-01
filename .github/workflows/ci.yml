@@ -175,3 +175,9 @@ jobs:
         run: |
           python -m pip install --quiet numpy networkx
           python test_smoke.py
+
+      - name: Prompt Registry GitOps Workbench
+        working-directory: prompt-registry-gitops-workbench
+        run: |
+          npm ci
+          npm test

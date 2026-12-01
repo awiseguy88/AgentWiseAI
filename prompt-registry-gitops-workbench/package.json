@@ -1,0 +1,37 @@
+{
+  "name": "prompt-registry-gitops-workbench",
+  "version": "0.1.0",
+  "description": "Self-hosted Node.js + Postgres + Docker Compose service with Git-backed bundle storage, bundle.yaml schema, content-hash computation, environment pointers, PR/webhook import, and eval-gated promotion for AI agent prompt/tool/model bundles.",
+  "homepage": "https://aaronwiseai.com/",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "test": "node --test test/smoke.mjs",
+    "docker-smoke": "bash test/docker-smoke.sh"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "js-yaml": "^4.1.0",
+    "pg": "^8.11.3"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "prompt",
+    "registry",
+    "gitops",
+    "eval",
+    "promotion",
+    "rollback",
+    "postgres",
+    "docker",
+    "self-hosted"
+  ],
+  "author": "awiseguy88 <18493653+awiseguy88@users.noreply.github.com>"
+}

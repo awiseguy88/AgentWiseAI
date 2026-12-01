@@ -1,0 +1,38 @@
+version: "3.8"
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      - POSTGRES_USER=registry
+      - POSTGRES_PASSWORD=registry
+      - POSTGRES_DB=registry
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U registry -d registry"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - DATABASE_URL=postgres://registry:registry@db:5432/registry
+      - BUNDLE_DIR=/app/data/bundles
+    volumes:
+      - app_data:/app/data
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:3000/api/health"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  pg_data:
+  app_data:

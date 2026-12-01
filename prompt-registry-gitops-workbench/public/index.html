@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prompt Registry GitOps Workbench</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="container">
+    <h1>Prompt Registry GitOps Workbench</h1>
+    <div class="status-bar">
+      <span class="badge" id="driver-badge">loading…</span>
+      <span class="badge" id="health-badge">checking…</span>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <nav class="tabs">
+    <a class="tab active" data-tab="dashboard">Dashboard</a>
+    <a class="tab" data-tab="bundles">Bundles</a>
+    <a class="tab" data-tab="pointers">Environment Pointers</a>
+    <a class="tab" data-tab="audit">Audit Log</a>
+  </nav>
+
+  <!-- Dashboard -->
+  <section id="tab-dashboard" class="tab-panel active">
+    <h2>Dashboard</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Bundles</h3>
+        <p id="bundle-count">-</p>
+      </div>
+      <div class="card">
+        <h3>Active Staging</h3>
+        <p id="staging-pointer" class="pointer-value">-</p>
+      </div>
+      <div class="card">
+        <h3>Active Production</h3>
+        <p id="prod-pointer" class="pointer-value">-</p>
+      </div>
+    </div>
+    <div class="actions">
+      <button class="btn btn-primary" onclick="app.openBundleEditor()">New Bundle</button>
+    </div>
+  </section>
+
+  <!-- Bundles -->
+  <section id="tab-bundles" class="tab-panel">
+    <h2>Bundles</h2>
+    <div class="toolbar">
+      <input type="text" id="bundle-filter" placeholder="Filter bundles…">
+      <button class="btn btn-primary" onclick="app.openBundleEditor()">Import Bundle</button>
+    </div>
+    <table id="bundles-table">
+      <thead>
+        <tr><th>Name</th><th>Version</th><th>Content Hash</th><th>Source</th><th>Actions</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <!-- Pointers -->
+  <section id="tab-pointers" class="tab-panel">
+    <h2>Environment Pointers</h2>
+    <div class="pointers-grid" id="pointers-grid"></div>
+  </section>
+
+  <!-- Audit -->
+  <section id="tab-audit" class="tab-panel">
+    <h2>Audit Log</h2>
+    <table id="audit-table">
+      <thead><tr><th>Time</th><th>Action</th><th>Environment</th><th>Bundle</th><th>Hash</th><th>Actor</th><th>Reason</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <!-- Bundle editor modal -->
+  <dialog id="bundle-modal">
+    <div class="modal-content">
+      <h3 id="modal-title">Import Bundle</h3>
+      <form id="bundle-form">
+        <label>Bundle YAML</label>
+        <textarea id="bundle-yaml" rows="10" required></textarea>
+        <div class="form-row">
+          <label>Actor</label><input type="text" id="bundle-actor" value="user" placeholder="user">
+          <label>Source</label><select id="bundle-source"><option>manual</option><option>webhook</option><option>ci</option></select>
+        </div>
+        <div class="form-actions">
+          <button type="button" class="btn" onclick="app.closeBundleEditor()">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Bundle</button>
+        </div>
+      </form>
+      <div id="bundle-result" class="result"></div>
+    </div>
+  </dialog>
+
+  <!-- Pointer promotion modal -->
+  <dialog id="pointer-modal">
+    <div class="modal-content">
+      <h3 id="pointer-modal-title">Promote / Rollback</h3>
+      <form id="pointer-form">
+        <input type="hidden" id="pointer-env">
+        <label>Environment</label>
+        <span id="pointer-env-label"></span>
+        <label>Bundle Name</label><input type="text" id="pointer-name" required placeholder="billing-agent">
+        <label>Version</label><input type="text" id="pointer-version" required placeholder="1.0.0">
+        <label>Actor</label><input type="text" id="pointer-actor" value="user" required>
+        <label>Reason</label><input type="text" id="pointer-reason" placeholder="Promote to staging">
+        <div class="form-actions">
+          <button type="button" class="btn" onclick="app.closePointerEditor()">Cancel</button>
+          <button type="button" class="btn btn-secondary" onclick="app.doRollback()">Rollback</button>
+          <button type="submit" class="btn btn-primary">Promote</button>
+        </div>
+      </form>
+      <div id="pointer-result" class="result"></div>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

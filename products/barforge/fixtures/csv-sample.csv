@@ -1,0 +1,7 @@
+value,symbology,label
+ABC-123,code128,Product A
+400638133393,ean13,Product B
+HELLO,code39,Product C
+SKU-001,code128,Item 1
+SKU-002,code128,Item 2
+SKU-003,code128,Item 3

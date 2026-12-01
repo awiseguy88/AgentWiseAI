@@ -1,0 +1,5 @@
+[
+  {"value": "ABC-123", "symbology": "code128", "label": "Product A"},
+  {"value": "400638133393", "symbology": "ean13", "label": "Product B"},
+  {"value": "HELLO WORLD", "symbology": "code39", "label": "Product C"}
+]

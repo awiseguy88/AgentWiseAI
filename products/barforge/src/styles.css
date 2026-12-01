@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+body { font-family: system-ui, sans-serif; margin: 0; padding: 0; background: #f5f5f7; color: #1a1a1a; }
+.app-header { text-align: center; padding: 1rem; background: #1e3a8a; color: white; }
+.app-header h1 { margin: 0; font-size: 1.75rem; }
+.app-header .subtitle { margin: 0.25rem 0 0; opacity: 0.85; }
+.app-main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 1rem; padding: 1rem; max-width: 1400px; margin: 0 auto; }
+.panel { background: white; border-radius: 8px; padding: 1rem; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+.control-row { display: flex; flex-direction: column; gap: 0.25rem; margin-bottom: 0.75rem; }
+.control-row label { font-size: 0.85rem; font-weight: 600; }
+.control-row input, .control-row select, .control-row textarea { padding: 0.4rem 0.5rem; border: 1px solid #ccc; border-radius: 4px; font-size: 0.9rem; }
+.sequence-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.5rem; }
+.sequence-grid div { display: flex; flex-direction: column; }
+.actions { margin-top: 1rem; }
+button.primary { background: #1e3a8a; color: white; border: none; padding: 0.5rem 1rem; border-radius: 4px; cursor: pointer; }
+button.primary:hover { background: #1e40af; }
+.preview-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 0.75rem; }
+.barcode-item { border: 1px solid #e5e7eb; border-radius: 6px; padding: 0.5rem; }
+.barcode-item.error { border-color: #dc2626; background: #fef2f2; }
+.barcode-label { font-size: 0.8rem; font-weight: 600; margin-bottom: 0.25rem; }
+.barcode-svg svg { width: 100%; height: auto; }
+.barcode-error { color: #dc2626; font-size: 0.8rem; }
+.barcode-actions { display: flex; gap: 0.25rem; margin-top: 0.25rem; }
+.barcode-actions button { font-size: 0.75rem; padding: 0.2rem 0.4rem; cursor: pointer; }
+.pagination { display: flex; gap: 0.25rem; justify-content: center; margin-top: 0.5rem; }
+.pagination button { padding: 0.25rem 0.5rem; cursor: pointer; }
+.pagination button.active { background: #1e3a8a; color: white; }
+.error { color: #dc2626; font-size: 0.85rem; margin-top: 0.5rem; min-height: 1.2em; }
+.app-footer { text-align: center; padding: 0.75rem; font-size: 0.85rem; color: #555; }
+@media (max-width: 768px) {
+  .app-main { grid-template-columns: 1fr; }
+  .sequence-grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,1234 @@
+{
+  "0.0": [
+    {
+      "point": [
+        -0.2847183548030346,
+        -8.487145311074664e-18,
+        8.632726564759846e-17
+      ],
+      "eigenvalues": [
+        -3.285946351271267,
+        -1.37976637595196,
+        4.665712727223228
+      ],
+      "min_abs_eigenvalue": 1.37976637595196,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 3.046190808178784e-16,
+      "label": "calculated"
+    },
+    {
+      "point": [
+        3.1724932597925184e-16,
+        9.559664752664239e-18,
+        0.0
+      ],
+      "eigenvalues": [
+        -3.000000000000001,
+        1.499999999999998,
+        1.5000000000000036
+      ],
+      "min_abs_eigenvalue": 1.499999999999998,
+      "morse_index": 1,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 0.0,
+      "label": "calculated"
+    },
+    {
+      "point": [
+        0.1423591774015173,
+        0.24657332818313923,
+        3.785179579540664e-18
+      ],
+      "eigenvalues": [
+        -3.2859463512712668,
+        -1.3797663759519618,
+        4.665712727223228
+      ],
+      "min_abs_eigenvalue": 1.3797663759519618,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 1.2437897028298151e-17,
+      "label": "calculated"
+    },
+    {
+      "point": [
+        0.14235917740151735,
+        -0.24657332818313954,
+        -7.919707140421572e-17
+      ],
+      "eigenvalues": [
+        -3.285946351271267,
+        -1.379766375951963,
+        4.66571272722323
+      ],
+      "min_abs_eigenvalue": 1.379766375951963,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 7.889177972198889e-16,
+      "label": "calculated"
+    }
+  ],
+  "0.1": [
+    {
+      "point": [
+        -0.2721147274148508,
+        2.983931224028559e-17,
+        -2.625944908635278e-18
+      ],
+      "eigenvalues": [
+        -3.3102563824450537,
+        -1.1714806091091263,
+        4.481736991554186
+      ],
+      "min_abs_eigenvalue": 1.1714806091091263,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 4.2566759193510443e-17,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -0.02648602571914964,
+        5.1325315592008684e-17,
+        4.798262300255364e-19
+      ],
+      "eigenvalues": [
+        -0.5661449978324562,
+        0.11908006079201372,
+        0.4470649370404409
+      ],
+      "min_abs_eigenvalue": 0.11908006079201372,
+      "morse_index": 1,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 1.3686118836221664e-16,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        0.0002842775683210193,
+        -0.0004923831917627445,
+        3.1271673591388388e-15
+      ],
+      "eigenvalues": [
+        -0.006542485310071511,
+        -0.0030518839725094567,
+        0.009594369282579746
+      ],
+      "min_abs_eigenvalue": 0.0030518839725094567,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 7.775330859307933e-17,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        0.00028427756832989995,
+        0.000492383191746776,
+        -1.1618236999708304e-15
+      ],
+      "eigenvalues": [
+        -0.006542485310061519,
+        -0.003051883972411986,
+        0.009594369282471728
+      ],
+      "min_abs_eigenvalue": 0.003051883972411986,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 4.725193884800243e-17,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        0.1360573637074253,
+        0.23565826668513834,
+        -6.743114303477034e-18
+      ],
+      "eigenvalues": [
+        -3.3102563824450533,
+        -1.1714806091091228,
+        4.481736991554178
+      ],
+      "min_abs_eigenvalue": 1.1714806091091228,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 3.963209652204367e-16,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        0.0132430128595757,
+        0.022937571118072413,
+        -1.3557297055950198e-17
+      ],
+      "eigenvalues": [
+        -0.5661449978324993,
+        0.11908006079203276,
+        0.4470649370404665
+      ],
+      "min_abs_eigenvalue": 0.11908006079203276,
+      "morse_index": 1,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 1.2838125779178747e-16,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        0.013243012859576233,
+        -0.022937571118074426,
+        2.3878392598031113e-16
+      ],
+      "eigenvalues": [
+        -0.5661449978325739,
+        0.11908006079206629,
+        0.44706493704050704
+      ],
+      "min_abs_eigenvalue": 0.11908006079206629,
+      "morse_index": 1,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 3.6721272957576994e-16,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        0.13605736370742538,
+        -0.2356582666851385,
+        -2.1116810861162404e-18
+      ],
+      "eigenvalues": [
+        -3.310256382445053,
+        -1.1714806091091257,
+        4.481736991554178
+      ],
+      "min_abs_eigenvalue": 1.1714806091091257,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 3.9936333522191037e-17,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -0.0016114766635996918,
+        0.0027911594565635024,
+        -0.005100306510853904
+      ],
+      "eigenvalues": [
+        -0.05438263827475587,
+        -0.003120161005306087,
+        0.057502799280060836
+      ],
+      "min_abs_eigenvalue": 0.003120161005306087,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 1.280859028005596e-16,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -0.0016114766636023514,
+        0.0027911594565594522,
+        0.005100306510852714
+      ],
+      "eigenvalues": [
+        -0.05438263827472351,
+        -0.0031201610052964505,
+        0.05750279928001852
+      ],
+      "min_abs_eigenvalue": 0.0031201610052964505,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 7.795767975831048e-17,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -0.0008468145284306034,
+        0.0014667257878295207,
+        -0.003828872680483102
+      ],
+      "eigenvalues": [
+        -0.02857856017640828,
+        0.001989944274999502,
+        0.026588615901409887
+      ],
+      "min_abs_eigenvalue": 0.001989944274999502,
+      "morse_index": 1,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 1.4455668012993802e-16,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -0.0008468145284535303,
+        0.0014667257878526643,
+        0.0038288726805022974
+      ],
+      "eigenvalues": [
+        -0.02857856017687216,
+        0.0019899442749803584,
+        0.02658861590189125
+      ],
+      "min_abs_eigenvalue": 0.0019899442749803584,
+      "morse_index": 1,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 4.840158283997318e-17,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -0.0005685551366748532,
+        -3.304130097711272e-15,
+        2.274909279088255e-16
+      ],
+      "eigenvalues": [
+        -0.006542485310125021,
+        -0.003051883973046454,
+        0.009594369283169814
+      ],
+      "min_abs_eigenvalue": 0.003051883973046454,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 7.790732019230975e-17,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -0.0008468145284357128,
+        -0.0014667257878265667,
+        -0.0038288726804806884
+      ],
+      "eigenvalues": [
+        -0.028578560176389965,
+        0.0019899442750049203,
+        0.02658861590138559
+      ],
+      "min_abs_eigenvalue": 0.0019899442750049203,
+      "morse_index": 1,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 1.530890396152195e-16,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -0.0008468145285309932,
+        -0.0014667257879878394,
+        0.003828872680607785
+      ],
+      "eigenvalues": [
+        -0.02857856017923606,
+        0.0019899442748619843,
+        0.026588615904376747
+      ],
+      "min_abs_eigenvalue": 0.0019899442748619843,
+      "morse_index": 1,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 1.5464995331984509e-16,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -0.0016114766635704635,
+        -0.002791159456525951,
+        -0.005100306510805994
+      ],
+      "eigenvalues": [
+        -0.0543826382738503,
+        -0.0031201610050186302,
+        0.057502799278871045
+      ],
+      "min_abs_eigenvalue": 0.0031201610050186302,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 3.0392366438175033e-16,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -0.0016114766636619155,
+        -0.002791159456652109,
+        0.005100306510951003
+      ],
+      "eigenvalues": [
+        -0.05438263827671047,
+        -0.003120161005920287,
+        0.05750279928263064
+      ],
+      "min_abs_eigenvalue": 0.003120161005920287,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 3.4933929454243844e-16,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -8.616644768708556e-14,
+        -6.593204597538946e-14,
+        0.003216301319191749
+      ],
+      "eigenvalues": [
+        -0.0062596368551016204,
+        -0.006259636852658557,
+        0.012519273707759515
+      ],
+      "min_abs_eigenvalue": 0.006259636852658557,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 2.2611543399186337e-16,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        1.1488838180505167e-13,
+        -1.2771968590593865e-13,
+        -2.22079235599864e-15
+      ],
+      "eigenvalues": [
+        -0.006250000000001199,
+        0.003124999998068643,
+        0.003125000001932334
+      ],
+      "min_abs_eigenvalue": 0.003124999998068643,
+      "morse_index": 1,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 0.0,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -3.358910215035078e-14,
+        4.944818100280504e-14,
+        -0.003216301319193471
+      ],
+      "eigenvalues": [
+        -0.006259636854563368,
+        -0.006259636853217469,
+        0.012519273707779943
+      ],
+      "min_abs_eigenvalue": 0.006259636853217469,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 1.2147529396044071e-16,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        0.0032229533271265045,
+        -2.2055266652859897e-16,
+        0.005100306510786906
+      ],
+      "eigenvalues": [
+        -0.054382638273444056,
+        -0.003120161004893365,
+        0.057502799278336944
+      ],
+      "min_abs_eigenvalue": 0.003120161004893365,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 1.3732004965506808e-16,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        0.003222953327103947,
+        1.5389908209988247e-16,
+        -0.005100306510765603
+      ],
+      "eigenvalues": [
+        -0.05438263827302634,
+        -0.003120161004760069,
+        0.05750279927778866
+      ],
+      "min_abs_eigenvalue": 0.003120161004760069,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 1.871798062027766e-16,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        0.0016936290569349568,
+        6.277371703789596e-16,
+        0.003828872680532861
+      ],
+      "eigenvalues": [
+        -0.028578560177524803,
+        0.0019899442749434114,
+        0.026588615902581724
+      ],
+      "min_abs_eigenvalue": 0.0019899442749434114,
+      "morse_index": 1,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 2.1150126294426596e-16,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        0.0016936290570229453,
+        8.437156256082369e-15,
+        -0.0038288726805832994
+      ],
+      "eigenvalues": [
+        -0.028578560178797667,
+        0.001989944274898973,
+        0.02658861590389914
+      ],
+      "min_abs_eigenvalue": 0.001989944274898973,
+      "morse_index": 1,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 2.2160809348601277e-16,
+      "label": "simulated"
+    }
+  ],
+  "0.05": [
+    {
+      "point": [
+        -0.28309183844566627,
+        -1.623228044560332e-17,
+        8.887616509444783e-18
+      ],
+      "eigenvalues": [
+        -3.2911921123432446,
+        -1.3510379860978878,
+        4.64223009844113
+      ],
+      "min_abs_eigenvalue": 1.3510379860978878,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 1.3969942446128584e-16,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        0.0031101713722847097,
+        -0.005386974837041798,
+        2.2482469222087944e-17
+      ],
+      "eigenvalues": [
+        -0.13709664174471148,
+        0.03212665392722368,
+        0.10496998781748802
+      ],
+      "min_abs_eigenvalue": 0.03212665392722368,
+      "morse_index": 1,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 3.9719106968203295e-17,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        0.0031101713722871084,
+        0.005386974837044973,
+        3.761171384136962e-17
+      ],
+      "eigenvalues": [
+        -0.13709664174487735,
+        0.032126653927301324,
+        0.10496998781757469
+      ],
+      "min_abs_eigenvalue": 0.032126653927301324,
+      "morse_index": 1,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 3.531770895095753e-17,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -0.0001421251608021863,
+        -3.0689500228220976e-14,
+        1.0647553489240115e-15
+      ],
+      "eigenvalues": [
+        -0.001635315754911604,
+        -0.0007630463534198384,
+        0.002398362108331665
+      ],
+      "min_abs_eigenvalue": 0.0007630463534198384,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 5.199790758667412e-17,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        7.106258010787842e-05,
+        -0.0001230839991075126,
+        -4.315091110719372e-15
+      ],
+      "eigenvalues": [
+        -0.0016353157541728618,
+        -0.0007630463458543585,
+        0.0023983621000261096
+      ],
+      "min_abs_eigenvalue": 0.0007630463458543585,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 2.4625796785592318e-17,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        0.14154591922283408,
+        0.2451647236979866,
+        8.5462205271286435e-16
+      ],
+      "eigenvalues": [
+        -3.2911921123432437,
+        -1.3510379860978872,
+        4.642230098441132
+      ],
+      "min_abs_eigenvalue": 1.3510379860978872,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 6.618816609810652e-15,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -0.006220342744558636,
+        7.521955836044463e-16,
+        -3.1824991829227353e-16
+      ],
+      "eigenvalues": [
+        -0.13709664174431002,
+        0.03212665392702929,
+        0.10496998781727979
+      ],
+      "min_abs_eigenvalue": 0.03212665392702929,
+      "morse_index": 1,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 1.223352796670312e-16,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        0.1415459192228342,
+        -0.24516472369798664,
+        8.490100548826553e-16
+      ],
+      "eigenvalues": [
+        -3.2911921123432437,
+        -1.3510379860978872,
+        4.642230098441132
+      ],
+      "min_abs_eigenvalue": 1.3510379860978872,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 6.3603396709063605e-15,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        7.106258036599183e-05,
+        0.00012308399953535752,
+        -2.6457005348338212e-15
+      ],
+      "eigenvalues": [
+        -0.001635315754681788,
+        -0.0007630463510917454,
+        0.002398362105774199
+      ],
+      "min_abs_eigenvalue": 0.0007630463510917454,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 8.435406124115227e-17,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -0.00020914345767710895,
+        -0.0003622470947417888,
+        -0.0009552762386304995
+      ],
+      "eigenvalues": [
+        -0.007058569693525576,
+        0.0005186488608449962,
+        0.006539920832679915
+      ],
+      "min_abs_eigenvalue": 0.0005186488608449962,
+      "morse_index": 1,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 1.0586140518157548e-16,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        0.0008264224492088689,
+        -3.3465054126672192e-15,
+        0.0012945458046303981
+      ],
+      "eigenvalues": [
+        -0.013945801221387777,
+        -0.0008336568356956909,
+        0.014779458057081137
+      ],
+      "min_abs_eigenvalue": 0.0008336568356956909,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 4.953919654535714e-17,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        0.0008264224490817646,
+        -1.279874645378175e-14,
+        -0.0012945458045062687
+      ],
+      "eigenvalues": [
+        -0.013945801218985258,
+        -0.0008336568349314745,
+        0.014779458053918282
+      ],
+      "min_abs_eigenvalue": 0.0008336568349314745,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 5.1569855545976975e-17,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -0.00041321122451060024,
+        0.0007157028351233877,
+        0.0012945458044540676
+      ],
+      "eigenvalues": [
+        -0.013945801218018226,
+        -0.0008336568346235971,
+        0.014779458052642153
+      ],
+      "min_abs_eigenvalue": 0.0008336568346235971,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 4.871302383409845e-17,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -0.0004132112245344199,
+        0.0007157028351324347,
+        -0.0012945458044802737
+      ],
+      "eigenvalues": [
+        -0.013945801218457447,
+        -0.0008336568347639219,
+        0.01477945805322148
+      ],
+      "min_abs_eigenvalue": 0.0008336568347639219,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 1.6787746841952607e-16,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -0.00041321122467868703,
+        -0.0007157028353499986,
+        0.001294545804729768
+      ],
+      "eigenvalues": [
+        -0.013945801223331247,
+        -0.0008336568363127071,
+        0.014779458059644727
+      ],
+      "min_abs_eigenvalue": 0.0008336568363127071,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 1.1746995316997557e-16,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -0.0004132112244478758,
+        -0.000715702835030664,
+        -0.0012945458043586904
+      ],
+      "eigenvalues": [
+        -0.013945801216038589,
+        -0.0008336568339968743,
+        0.014779458050034909
+      ],
+      "min_abs_eigenvalue": 0.0008336568339968743,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 1.5384955852140885e-16,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -0.00020914345762777797,
+        0.0003622470946014802,
+        -0.0009552762385420695
+      ],
+      "eigenvalues": [
+        -0.007058569691381939,
+        0.0005186488609116762,
+        0.006539920830469374
+      ],
+      "min_abs_eigenvalue": 0.0005186488609116762,
+      "morse_index": 1,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 1.7940552070359378e-16,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -0.00020914345760135976,
+        0.0003622470945386353,
+        0.0009552762384868876
+      ],
+      "eigenvalues": [
+        -0.007058569690292904,
+        0.0005186488609768977,
+        0.0065399208293143414
+      ],
+      "min_abs_eigenvalue": 0.0005186488609768977,
+      "morse_index": 1,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 4.9651081104173434e-17,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -2.2213924578265983e-13,
+        2.922148529436441e-14,
+        -0.0008061688405100074
+      ],
+      "eigenvalues": [
+        -0.0015631083331705256,
+        -0.0015631083281278943,
+        0.0031262166612979754
+      ],
+      "min_abs_eigenvalue": 0.0015631083281278943,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 9.759985545372432e-17,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -1.8088305835861357e-13,
+        -1.0802655129501216e-13,
+        0.0008061688405252825
+      ],
+      "eigenvalues": [
+        -0.001563108333110089,
+        -0.0015631083283677435,
+        0.0031262166614767213
+      ],
+      "min_abs_eigenvalue": 0.0015631083283677435,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 9.028648702284629e-17,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -0.00020914345764218274,
+        -0.0003622470946586988,
+        0.0009552762385702566
+      ],
+      "eigenvalues": [
+        -0.007058569692172653,
+        0.0005186488609014399,
+        0.006539920831271656
+      ],
+      "min_abs_eigenvalue": 0.0005186488609014399,
+      "morse_index": 1,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 1.0417503131378423e-16,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        0.00041828691559096716,
+        -3.2900665251460553e-15,
+        0.0009552762387986897
+      ],
+      "eigenvalues": [
+        -0.0070585696974030405,
+        0.0005186488606992638,
+        0.006539920836702776
+      ],
+      "min_abs_eigenvalue": 0.0005186488606992638,
+      "morse_index": 1,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 9.63577084091735e-17,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -4.813473457468108e-16,
+        5.924275024576133e-16,
+        7.189953393073769e-17
+      ],
+      "eigenvalues": [
+        -0.0015624999999999114,
+        0.0007812499999913138,
+        0.0007812500000083753
+      ],
+      "min_abs_eigenvalue": 0.0007812499999913138,
+      "morse_index": 1,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 1.1024666305413758e-31,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        0.0004182869155579275,
+        8.834237149864972e-15,
+        -0.0009552762387815727
+      ],
+      "eigenvalues": [
+        -0.007058569696937633,
+        0.0005186488607068817,
+        0.006539920836229752
+      ],
+      "min_abs_eigenvalue": 0.0005186488607068817,
+      "morse_index": 1,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 6.644448010196712e-17,
+      "label": "simulated"
+    }
+  ],
+  "0.01": [
+    {
+      "point": [
+        -0.28470496725491296,
+        4.0579442118898325e-18,
+        6.046146255988725e-18
+      ],
+      "eigenvalues": [
+        -3.2859951751449605,
+        -1.379524594641862,
+        4.665519769786824
+      ],
+      "min_abs_eigenvalue": 1.379524594641862,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 4.305869705808073e-17,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        0.0001222442603120439,
+        -0.00021173326976721128,
+        4.786522672370056e-16
+      ],
+      "eigenvalues": [
+        -0.005436484790575902,
+        0.001310740896820374,
+        0.0041257438937559714
+      ],
+      "min_abs_eigenvalue": 0.001310740896820374,
+      "morse_index": 1,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 2.640868754713016e-17,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        0.00012224426019156938,
+        0.00021173326949570643,
+        3.897016583207134e-16
+      ],
+      "eigenvalues": [
+        -0.005436484777608942,
+        0.0013107408904180504,
+        0.004125743887189558
+      ],
+      "min_abs_eigenvalue": 0.0013107408904180504,
+      "morse_index": 1,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 5.780499181700695e-17,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -0.00024448851993809085,
+        -2.824295517676835e-14,
+        -1.1259929224889077e-15
+      ],
+      "eigenvalues": [
+        -0.0054364847614789555,
+        0.0013107408824574174,
+        0.0041257438790227585
+      ],
+      "min_abs_eigenvalue": 0.0013107408824574174,
+      "morse_index": 1,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 5.828491659644223e-17,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        0.14235248362745648,
+        0.24656173422637115,
+        -1.3363221418187495e-17
+      ],
+      "eigenvalues": [
+        -3.285995175144961,
+        -1.3795245946418593,
+        4.665519769786821
+      ],
+      "min_abs_eigenvalue": 1.3795245946418593,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 2.1594563108057401e-16,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        0.14235248362745648,
+        -0.24656173422637157,
+        -4.603133353704112e-17
+      ],
+      "eigenvalues": [
+        -3.2859951751449605,
+        -1.379524594641862,
+        4.6655197697868225
+      ],
+      "min_abs_eigenvalue": 1.379524594641862,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 5.422661944068446e-16,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -5.684833413373156e-06,
+        2.211669699642482e-12,
+        -1.282234511186976e-13
+      ],
+      "eigenvalues": [
+        -6.540871556781622e-05,
+        -3.052283937333102e-05,
+        9.593155494003704e-05
+      ],
+      "min_abs_eigenvalue": 3.052283937333102e-05,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 2.5109725598378326e-17,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        3.332226632166766e-05,
+        1.470272080171101e-13,
+        5.203125201054955e-05
+      ],
+      "eigenvalues": [
+        -0.0005623132334523495,
+        -3.4021905148601e-05,
+        0.0005963351386019495
+      ],
+      "min_abs_eigenvalue": 3.4021905148601e-05,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 2.0769543789428198e-16,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -1.6661134621632887e-05,
+        -2.8857931472644867e-05,
+        -5.203125520926696e-05
+      ],
+      "eigenvalues": [
+        -0.0005623132901804108,
+        -3.402192335008703e-05,
+        0.0005963352135292764
+      ],
+      "min_abs_eigenvalue": 3.402192335008703e-05,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 1.5504580490595724e-16,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -5.532567532442028e-12,
+        -3.7789662477584587e-13,
+        -3.227373503998619e-05
+      ],
+      "eigenvalues": [
+        -6.2501038827032e-05,
+        -6.250091405320617e-05,
+        0.00012500195288112632
+      ],
+      "min_abs_eigenvalue": 6.250091405320617e-05,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 5.899379088177232e-17,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -1.6661134965922016e-05,
+        2.8857931379746515e-05,
+        5.203125553678496e-05
+      ],
+      "eigenvalues": [
+        -0.0005623132941412842,
+        -3.4021924665653106e-05,
+        0.0005963352188074923
+      ],
+      "min_abs_eigenvalue": 3.4021924665653106e-05,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 1.0755279148409525e-16,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        1.7762828346843415e-15,
+        2.5904124673329924e-15,
+        3.2273735017009273e-05
+      ],
+      "eigenvalues": [
+        -6.2500976343427e-05,
+        -6.250097627257252e-05,
+        0.00012500195261644365
+      ],
+      "min_abs_eigenvalue": 6.250097627257252e-05,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 1.7737337159979855e-25,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        -8.334611847820342e-06,
+        1.4435971356342994e-05,
+        3.818901806830025e-05
+      ],
+      "eigenvalues": [
+        -0.0002812931590743576,
+        2.100400624794392e-05,
+        0.00026028915282474844
+      ],
+      "min_abs_eigenvalue": 2.100400624794392e-05,
+      "morse_index": 1,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 5.615085928503868e-17,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        3.332226186974906e-05,
+        2.5944620566653253e-13,
+        -5.203124827256379e-05
+      ],
+      "eigenvalues": [
+        -0.0005623131550330784,
+        -3.402188028273678e-05,
+        0.000596335035315371
+      ],
+      "min_abs_eigenvalue": 3.402188028273678e-05,
+      "morse_index": 2,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 3.25593555381931e-17,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        1.6669230812893716e-05,
+        2.6424636014866754e-14,
+        3.8189022605313796e-05
+      ],
+      "eigenvalues": [
+        -0.0002812932634085329,
+        2.100400257326377e-05,
+        0.0002602892608330488
+      ],
+      "min_abs_eigenvalue": 2.100400257326377e-05,
+      "morse_index": 1,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 1.219600348627187e-16,
+      "label": "simulated"
+    },
+    {
+      "point": [
+        1.6669232318591538e-05,
+        3.1829195336293283e-15,
+        -3.8189023570998496e-05
+      ],
+      "eigenvalues": [
+        -0.00028129328585524427,
+        2.1004001814817303e-05,
+        0.00026028928403920554
+      ],
+      "min_abs_eigenvalue": 2.1004001814817303e-05,
+      "morse_index": 1,
+      "non_degenerate": true,
+      "degenerate_stop": false,
+      "grad_norm": 8.942951554207179e-18,
+      "label": "simulated"
+    }
+  ]
+}

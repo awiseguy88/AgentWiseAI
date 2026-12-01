@@ -1,0 +1,24 @@
+{
+  "name": "barforge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Browser-only 1D barcode generator studio — Code 128, Code 39, EAN-13, UPC-A, ITF, Code 93, MSI with batch generation and SVG/PNG export.",
+  "type": "module",
+  "homepage": "https://aaronwiseai.com/",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.4"
+  }
+}

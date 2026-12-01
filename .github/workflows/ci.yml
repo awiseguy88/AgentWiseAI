@@ -153,6 +153,14 @@ jobs:
           npm run build
           npm test
 
+      - name: BarForge
+        working-directory: products/barforge
+        run: |
+          npm ci
+          npm run typecheck
+          npm run build
+          npm test
+
       - name: Goodhart's Law in Evolution
         working-directory: experiments/goodharts-law-evolution
         run: |

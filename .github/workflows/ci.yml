@@ -109,6 +109,13 @@ jobs:
           npm run build
           npm test
 
+      - name: CropCraft
+        working-directory: products/cropcraft
+        run: |
+          npm ci
+          npm run build
+          npm test
+
       - name: PicturaBox
         working-directory: products/picturabox
         run: |

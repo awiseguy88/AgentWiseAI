@@ -1,0 +1,56 @@
+name: vqcs-saturation-counterexample
+title: "Experiment: VQCS Saturation Conjecture Counterexample — 4-Qubit State Requiring 3 Layers"
+claim: >
+  For L=4 VQCS with periodic H_ZZ, the target state |Psi_T> = (|Psi_R>+|Psi_S>)/sqrt(2)
+  is preparable with p=3 layers (gamma=(pi/4, 5pi/16, 3pi/8), beta=(3pi/8, pi/4, 0))
+  but NOT preparable with p=2 layers, refuting the strong VQCS saturation conjecture.
+sources:
+  primary:
+    doi: "10.48550/arXiv:2611.31308"
+    citation: "Jiang, E. (2026), A counterexample to the Ho-Hsieh VQCS saturation conjecture"
+  supporting:
+    - citation: "Ho & Hsieh (2019), Efficient variational simulation of non-trivial quantum states, SciPost Physics 6(3), 029"
+      doi: ""
+hypothesis:
+  H1: >
+    The 3-layer VQCS circuit with stated gamma,beta produces |Psi_T> to numerical
+    precision (fidelity >= 1-1e-12).
+  H2: >
+    No choice of 4 real parameters (gamma1,beta1,gamma2,beta2) makes the 2-layer
+    VQCS circuit produce |Psi_T> (best fidelity < 1-1e-8 over >=1000 random restarts
+    + analytic condition check).
+  H3: >
+    The free-fermion analytic condition sin^2(2gamma1)=sin^2(2gamma2)=1 plus
+    exp(4i beta1)=1 and =-1 is contradictory, confirming p=2 infeasibility.
+baseline:
+  description: "VQCS ansatz with p=3 layers using exact parameters from Jiang (2026)"
+  solver: "2^4-dim complex matrix exponentials (eigendecomposition)"
+proposed_model:
+  description: "VQCS ansatz with p=2 layers, optimized over 4 real parameters"
+  solver: "SciPy L-BFGS-B with >=1000 random restarts + analytic condition check"
+primary_metric:
+  name: "Fidelity F(|Psi(gamma,beta)>, |Psi_T>)"
+  formula: "|<Psi_T|Psi(gamma,beta)>|^2"
+units:
+  fidelity: "dimensionless"
+threshold:
+  pass_condition: "p=3 fidelity >= 1-1e-12 AND p=2 max fidelity < 1-1e-8 over >=1000 restarts"
+  fail_condition: "p=2 fidelity >= 1-1e-8"
+  inconclusive_condition: "Optimizer fails to converge while partial results agree"
+  analytic_check: "sin^2(2gamma1)=sin^2(2gamma2)=1 and exp(4i beta1) contradiction"
+assumptions:
+  - "VQCS ansatz exactly as defined with periodic boundary conditions for H_ZZ (Z_4 Z_1 term)"
+  - "H_X = -sum_i X_i, H_ZZ = -sum_i Z_i Z_{i+1} (periodic)"
+  - "Complex exponentials computed in double precision via eigendecomposition"
+  - "|Psi_T> = (|Psi_R>+|Psi_S>)/sqrt(2) normalized"
+  - "|Psi_R> = 1/2(|++-->+|-++->+|--++>+|+--+>)"
+  - "|Psi_S> = 1/sqrt(2)(|+-+->+|-+-+>)"
+  - "Phase convention: |+>=(|0>+|1>)/sqrt(2), |->=(|0>-|1>)/sqrt(2)"
+stop_condition:
+  - "If p=3 fidelity < 1-1e-12"
+  - "If p=2 reaches fidelity >= 1-1e-8"
+  - "If optimizer fails to converge for >10% of restarts"
+reproduction_command: "python3 experiments/vqcs-saturation-counterexample/simulate.py"
+smoke_test: "python3 experiments/vqcs-saturation-counterexample/test_smoke.py"
+results_labeling: "All results labeled calculated (p=3 fidelity with stated params) or simulated (p=2 optimization, numeric restarts)"
+dependencies: "Python 3.8+ with numpy, scipy"

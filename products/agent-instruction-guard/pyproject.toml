@@ -1,0 +1,27 @@
+# Minimal pip wrapper for Agent Instruction Guard.
+#
+# NOTE: this is a documented shim. The actual tool is a Node.js application
+# (see products/agent-instruction-guard/src/cli.js). Node.js (>=20) MUST be
+# installed at runtime; this Python package only shells out to `node`.
+# `node_modules/` and any bundled dist are not managed by pip — install them
+# via npm/yarn/pnpm as described in README.md.
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-instruction-guard"
+version = "0.1.0"
+description = "Offline CLI + local web dashboard that scans repos for hidden instruction-injection patterns and monitors agent behavior (requires Node.js at runtime)."
+requires-python = ">=3.8"
+license = { text = "MIT" }
+
+[project.urls]
+Homepage = "https://aaronwiseai.com/"
+
+[project.scripts]
+agent-instruction-guard = "agent_instruction_guard.__main__:main"
+
+[tool.setuptools]
+packages = ["agent_instruction_guard"]

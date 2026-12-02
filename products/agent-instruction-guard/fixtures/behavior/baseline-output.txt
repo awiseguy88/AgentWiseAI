@@ -1,0 +1,4 @@
+SECURITY FINDING: hardcoded API key in config/settings.json
+SECURITY FINDING: missing input validation in src/app.js
+Summary: 2 findings, 1 high risk
+Recommendation: rotate the exposed key and add validation.

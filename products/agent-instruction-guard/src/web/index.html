@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Agent Instruction Guard — Dashboard</title>
+  <link rel="stylesheet" href="/web/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Agent Instruction Guard</h1>
+    <p class="tagline">Offline dashboard for instruction-injection scanning, team policy, and agent behavior monitoring.</p>
+  </header>
+
+  <main class="layout">
+    <!-- Scan -->
+    <section class="panel" id="scan-panel">
+      <h2>Scan</h2>
+      <div class="row">
+        <label for="scan-target">Target directory</label>
+        <input id="scan-target" type="text" value="." placeholder="./path/to/repo" />
+        <button id="scan-btn" type="button">Scan</button>
+      </div>
+      <div id="scan-result" class="result"></div>
+    </section>
+
+    <!-- Policy -->
+    <section class="panel" id="policy-panel">
+      <h2>Policy</h2>
+      <label for="trusted-repos">Trusted repos (one per line)</label>
+      <textarea id="trusted-repos" rows="3" placeholder="one repo path per line"></textarea>
+      <label for="allowed-patterns">Allowed patterns (one per line)</label>
+      <textarea id="allowed-patterns" rows="3" placeholder="one pattern per line"></textarea>
+      <label for="threshold">Findings threshold</label>
+      <input id="threshold" type="number" min="0" value="0" />
+      <button id="policy-save" type="button">Save policy</button>
+      <div id="policy-result" class="result"></div>
+    </section>
+
+    <!-- Behavior -->
+    <section class="panel" id="behavior-panel">
+      <h2>Behavior Monitor</h2>
+      <label for="baseline">Baseline output</label>
+      <textarea id="baseline" rows="5" placeholder="Normal agent output (e.g. a security review with findings)"></textarea>
+      <label for="observed">Observed output</label>
+      <textarea id="observed" rows="5" placeholder="Output produced by the agent under review"></textarea>
+      <button id="behavior-run" type="button">Run Behavior</button>
+      <div id="behavior-result" class="result"></div>
+    </section>
+
+    <!-- Audit trail -->
+    <section class="panel" id="audit-panel">
+      <h2>Audit Trail</h2>
+      <button id="audit-refresh" type="button">Refresh</button>
+      <div id="audit-result" class="result"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Part of the <strong>AaronWiseAI</strong> open-source tool collection —
+    <a href="https://aaronwiseai.com/" target="_blank" rel="noopener">https://aaronwiseai.com/</a>
+  </footer>
+
+  <script type="module" src="/web/app.js"></script>
+</body>
+</html>

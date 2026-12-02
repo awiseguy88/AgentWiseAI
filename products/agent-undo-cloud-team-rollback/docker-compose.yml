@@ -1,0 +1,12 @@
+services:
+  agent-undo:
+    build: .
+    ports:
+      - "4173:4173"
+    environment:
+      - PORT=4173
+      - DB_PATH=/data/app.db
+    volumes:
+      - db-data:/data
+volumes:
+  db-data:

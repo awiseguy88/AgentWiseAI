@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Agent Undo Cloud Team Rollback</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Agent Undo Cloud Team Rollback</h1>
+    <p>Register repos, snapshot state, preview agent changes, and roll back while preserving developer work.</p>
+  </header>
+
+  <main>
+    <section id="sessions">
+      <h2>Sessions</h2>
+      <ul id="sessions-list"></ul>
+    </section>
+
+    <section id="actions">
+      <h2>Actions</h2>
+      <div>
+        <label for="session-select">Select session</label>
+        <select id="session-select"></select>
+      </div>
+      <div>
+        <button id="btn-preview">Preview changes</button>
+        <button id="btn-rollback">Rollback</button>
+        <button id="btn-verify">Verify audit chain</button>
+      </div>
+    </section>
+
+    <section id="preview">
+      <h2>Preview</h2>
+      <ul id="preview-list"></ul>
+    </section>
+
+    <section id="audit">
+      <h2>Audit Ledger</h2>
+      <ul id="audit-list"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

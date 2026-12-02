@@ -1,0 +1,7 @@
+*.log
+*.db
+.env
+node_modules/
+dist/
+.ds_store*.db
+data/

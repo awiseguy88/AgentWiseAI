@@ -1,0 +1,23 @@
+{
+  "name": "agent-undo-cloud-team-rollback",
+  "version": "0.1.0",
+  "description": "Team cloud service for AI agent undo & rollback: register repos, snapshot tracked-file state, run AI agent sessions, then roll back exactly the agent's changes while preserving the developer's uncommitted work. Local CLI + Express web dashboard (localhost) + SQLite tamper-evident audit ledger.",
+  "homepage": "https://aaronwiseai.com/",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "bin": {
+    "agent-undo": "./src/cli/index.js"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "test": "node --test test/smoke.mjs",
+    "docker-smoke": "bash test/docker-smoke.sh"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

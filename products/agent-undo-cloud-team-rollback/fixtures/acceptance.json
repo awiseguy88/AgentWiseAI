@@ -1,0 +1,28 @@
+{
+  "fixtures": [
+    {
+      "name": "payment_route_modification",
+      "file": "src/payment-route.js",
+      "action": "modify",
+      "expected_after_rollback": "restored to baseline"
+    },
+    {
+      "name": "database_config_modification",
+      "file": "config/db.json",
+      "action": "modify",
+      "expected_after_rollback": "restored to baseline"
+    },
+    {
+      "name": "tracked_file_deletion",
+      "file": "legacy-module.js",
+      "action": "delete",
+      "expected_after_rollback": "restored from baseline"
+    },
+    {
+      "name": "developer_uncommitted_edit_preserved",
+      "file": "developer-notes.md",
+      "action": "modify (before agent run, uncommitted)",
+      "expected_after_rollback": "unchanged"
+    }
+  ]
+}

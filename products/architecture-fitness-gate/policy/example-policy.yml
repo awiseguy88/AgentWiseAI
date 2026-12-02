@@ -1,0 +1,81 @@
+# Example Architecture Fitness Gate policy pack.
+#
+# Place this file at the repository root as `.architecture-fitness-gate.yml`
+# (or `architecture-fitness.yml`) for the gate to find it. The gate scans the
+# repo for imports and evaluates every rule below against the import graph.
+#
+# Layers group files by architecture concern. Rules declare which import edges
+# between layers are allowed or forbidden. Ownership and change-locality rules
+# constrain which files a PR may touch.
+
+version: 1
+name: example-policy
+description: >-
+  Demonstrates an Architecture Fitness Gate policy: a clean hexagonal /
+  layered architecture where the domain layer may not import from
+  infrastructure.
+
+layers:
+  - name: domain
+    match:
+      - "src/domain/**"
+      - "src/core/**"
+  - name: application
+    match:
+      - "src/application/**"
+      - "src/services/**"
+  - name: infrastructure
+    match:
+      - "src/infrastructure/**"
+      - "src/db/**"
+      - "src/adapters/**"
+  - name: interface
+    match:
+      - "src/interface/**"
+      - "src/controllers/**"
+      - "src/routes/**"
+
+rules:
+  # The core rule from the issue: domain must never import infrastructure.
+  - name: no-domain-to-infrastructure
+    type: import
+    from: domain
+    to: infrastructure
+    action: forbid
+    severity: error
+    description: >-
+      The domain layer must not depend on infrastructure. This keeps the
+      domain pure and testable in isolation.
+
+  # Domain may not import the interface layer either (no upward dependency).
+  - name: no-domain-to-interface
+    type: import
+    from: domain
+    to: interface
+    action: forbid
+    severity: error
+
+  # Application may not import interface directly.
+  - name: no-application-to-interface
+    type: import
+    from: application
+    to: interface
+    action: forbid
+    severity: warn
+
+  # Change-locality budget: a PR should stay small.
+  - name: change-locality
+    type: change-locality
+    maxFiles: 25
+    severity: warn
+
+ownership:
+  - module: "src/domain/**"
+    owners:
+      - platform-team
+  - module: "src/infrastructure/**"
+    owners:
+      - platform-team
+
+changeLocality:
+  maxFilesChanged: 25

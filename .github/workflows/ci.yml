@@ -95,6 +95,13 @@ jobs:
           npm run typecheck
           npm test
 
+      - name: Architecture Fitness Gate
+        working-directory: products/architecture-fitness-gate
+        run: |
+          npm ci
+          npm run typecheck
+          npm test
+
       - name: TokenScope
         working-directory: products/token-scope
         run: |

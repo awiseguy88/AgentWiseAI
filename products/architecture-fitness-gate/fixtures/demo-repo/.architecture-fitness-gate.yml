@@ -1,0 +1,36 @@
+# Fixture policy pack: forbids domain -> infrastructure imports.
+version: 1
+name: demo-policy
+description: >-
+  Fixture policy for the demo repo. The domain layer imports infrastructure
+  (see src/domain/order.ts -> src/infrastructure/db.ts), so the gate must fail
+  while the unit tests in src/domain/order.test.ts still pass.
+
+layers:
+  - name: domain
+    match:
+      - "src/domain/**"
+  - name: application
+    match:
+      - "src/application/**"
+  - name: infrastructure
+    match:
+      - "src/infrastructure/**"
+
+rules:
+  - name: no-domain-to-infrastructure
+    type: import
+    from: domain
+    to: infrastructure
+    action: forbid
+    severity: error
+    description: >-
+      The domain layer must not depend on infrastructure.
+
+  - name: change-locality
+    type: change-locality
+    maxFiles: 25
+    severity: warn
+
+changeLocality:
+  maxFilesChanged: 25

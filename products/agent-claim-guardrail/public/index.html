@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agent Claim Guardrail</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Agent Claim Guardrail</h1>
+      <p class="tagline">Never say it. Scan it. Log it.</p>
+    </header>
+
+    <!-- Scan Playground -->
+    <section id="scan" class="tab-content active">
+      <h2>Pre-Send Scan</h2>
+      <div class="form-group">
+        <label for="scan-team">Team:</label>
+        <input type="text" id="scan-team" value="support" placeholder="Team name">
+      </div>
+      <div class="form-group">
+        <label for="scan-input">Draft Answer:</label>
+        <textarea id="scan-input" rows="4" placeholder="Paste the agent's draft answer here..."></textarea>
+      </div>
+      <button id="scan-btn">Scan Answer</button>
+      <div id="scan-result" class="result">
+        <!-- Verdict displayed here -->
+      </div>
+      <div id="scan-error" class="error"></div>
+    </section>
+
+    <!-- Policy Library -->
+    <section id="policies" class="tab-content">
+      <h2>Policy Library</h2>
+      <div class="form-group">
+        <label for="policy-team">Team:</label>
+        <input type="text" id="policy-team" value="support" placeholder="Team name">
+      </div>
+      <div class="form-group">
+        <label for="policy-phrase">Banned Phrase:</label>
+        <input type="text" id="policy-phrase" placeholder="Exact phrase the agent must never say">
+      </div>
+      <div class="form-group">
+        <label for="policy-severity">Severity:</label>
+        <select id="policy-severity">
+          <option value="block">Block (auto-block)</option>
+          <option value="flag">Flag (review queue)</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="policy-category">Category:</label>
+        <select id="policy-category">
+          <option value="pricing">Pricing</option>
+          <option value="refunds">Refunds</option>
+          <option value="discounts">Discounts</option>
+          <option value="status">Status</option>
+          <option value="shipping">Shipping</option>
+          <option value="general">General</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="policy-description">Description:</label>
+        <input type="text" id="policy-description" placeholder="Why is this banned?">
+      </div>
+      <button id="add-policy-btn">Add Policy</button>
+      <div id="policy-result" class="result"></div>
+      <div id="policy-error" class="error"></div>
+
+      <h3>Existing Policies</h3>
+      <ul id="policy-list"></ul>
+      <button id="load-policies-btn">Load Policies</button>
+    </section>
+
+    <!-- Review Queue -->
+    <section id="review" class="tab-content">
+      <h2>Review Queue</h2>
+      <div class="form-group">
+        <label for="review-team">Team:</label>
+        <input type="text" id="review-team" value="support" placeholder="Team name">
+      </div>
+      <button id="load-review-btn">Load Review Queue</button>
+      <div id="review-error" class="error"></div>
+      <div id="review-list">
+        <!-- Flagged answers displayed here -->
+      </div>
+    </section>
+
+    <!-- Answer Log / Incident Replay -->
+    <section id="answers" class="tab-content">
+      <h2>Answer Log</h2>
+      <div class="form-group">
+        <label for="answers-team">Team:</label>
+        <input type="text" id="answers-team" value="support" placeholder="Team name">
+      </div>
+      <button id="load-answers-btn">Load Answer Log</button>
+      <button id="verify-log-btn">Verify Integrity</button>
+      <div id="answers-error" class="error"></div>
+      <div id="answers-list">
+        <!-- Answer log displayed here -->
+      </div>
+    </section>
+
+    <!-- Tab Navigation -->
+    <nav class="tabs">
+      <button class="tab-link active" data-tab="scan">Scan</button>
+      <button class="tab-link" data-tab="policies">Policies</button>
+      <button class="tab-link" data-tab="review">Review</button>
+      <button class="tab-link" data-tab="answers">Log</button>
+    </nav>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

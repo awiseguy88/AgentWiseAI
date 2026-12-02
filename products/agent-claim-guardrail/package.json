@@ -1,0 +1,30 @@
+{
+  "name": "agent-claim-guardrail",
+  "version": "1.0.0",
+  "description": "Self-hosted Node/Express + Postgres claim guardrail for customer-facing AI agents: a per-team never-say policy library, pre-send scan API (block/flag/allow), immutable answer log, and review queue.",
+  "type": "module",
+  "homepage": "https://aaronwiseai.com/",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pg": "^8.14.1"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.14.0",
+    "@types/pg": "^8.11.11",
+    "typescript": "^5.8.2",
+    "tsx": "^4.19.3",
+    "vitest": "^3.1.1"
+  }
+}

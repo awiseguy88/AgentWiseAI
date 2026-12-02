@@ -175,3 +175,11 @@ jobs:
         run: |
           python -m pip install --quiet numpy networkx
           python test_smoke.py
+
+      - name: Agent Claim Guardrail
+        working-directory: products/agent-claim-guardrail
+        run: |
+          npm ci
+          npm run typecheck
+          npm run build
+          npm test

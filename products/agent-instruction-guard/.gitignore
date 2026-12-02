@@ -1,0 +1,31 @@
+node_modules/
+dist/
+dist-core/
+.env
+.env.local
+outputs/*
+!outputs/.gitkeep
+*.log
+*.tsbuildinfo
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+
+# Local tool state
+.local/
+__pycache__/
+
+# experiment smoke outputs
+experiments/*/results_smoke/
+
+# test artifacts
+**/out-report.html
+
+# scan report output
+report-output/
+
+# audit trail
+.agent-instruction-guard/

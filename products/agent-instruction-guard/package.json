@@ -1,0 +1,24 @@
+{
+  "name": "agent-instruction-guard",
+  "version": "0.1.0",
+  "description": "CLI + CI check that scans repo files for hidden instruction patterns (imperative commands, role overrides, output manipulation) and produces a risk report with file/line references. Includes web dashboard, team policy config, and agent behavior monitoring.",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "agent-instruction-guard": "src/cli.js"
+  },
+  "scripts": {
+    "dev": "node src/cli.js dev",
+    "build": "node src/cli.js build",
+    "preview": "node src/cli.js preview",
+    "scan": "node src/cli.js scan",
+    "serve": "node src/cli.js serve",
+    "test": "node test/scan.test.js && node test/behavior.test.js",
+    "typecheck": "node --check-existing"
+  },
+  "homepage": "https://aaronwiseai.com/",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -170,6 +170,10 @@ jobs:
           npm ci
           npm test
 
+      - name: Agent Instruction Guard
+        working-directory: products/agent-instruction-guard
+        run: npm test
+
       - name: SIS Epidemic Threshold
         working-directory: experiments/sis-epidemic-threshold
         run: |

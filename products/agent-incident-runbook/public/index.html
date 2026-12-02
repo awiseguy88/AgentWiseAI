@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agent Incident Response Runbook</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Agent Incident Response Runbook</h1>
+    <p class="subtitle">Self-hosted Node.js + SQLite + browser UI for agent incident response</p>
+  </header>
+
+  <nav>
+    <button onclick="showSection('dashboard')">Dashboard</button>
+    <button onclick="showSection('ingest')">Ingest</button>
+    <button onclick="showSection('incidents')">Incidents</button>
+    <button onclick="showSection('kill-switch')">Kill Switch</button>
+    <button onclick="showSection('recover')">Recover</button>
+    <button onclick="showSection('learn')">Learn</button>
+  </nav>
+
+  <main>
+    <!-- Dashboard -->
+    <section id="dashboard" class="section">
+      <h2>Dashboard</h2>
+      <div class="summary-grid">
+        <div class="card"><div class="big-number" id="stat-total-runs">0</div><div class="label">Total Runs</div></div>
+        <div class="card"><div class="big-number" id="stat-total-cost">$0.00</div><div class="label">Total Cost</div></div>
+        <div class="card"><div class="big-number" id="stat-halted-runs">0</div><div class="label">Halted Runs</div></div>
+        <div class="card"><div class="big-number" id="stat-sev1">0</div><div class="label">SEV1 Incidents</div></div>
+        <div class="card"><div class="big-number" id="stat-sev2">0</div><div class="label">SEV2 Incidents</div></div>
+        <div class="card"><div class="big-number" id="stat-open-incidents">0</div><div class="label">Open Incidents</div></div>
+        <div class="card"><div class="big-number" id="stat-kill-switches">0</div><div class="label">Kill Switches</div></div>
+      </div>
+      <button onclick="refreshDashboard()">Refresh</button>
+    </section>
+
+    <!-- Ingest -->
+    <section id="ingest" class="section hidden">
+      <h2>Ingest Trace</h2>
+      <div>
+        <label>Trace fixture path:</label>
+        <input type="text" id="trace-path" value="fixtures/cost-loop-243.jsonl" />
+        <button onclick="ingestTrace()">Ingest JSONL</button>
+      </div>
+      <div id="ingest-result" class="result"></div>
+    </section>
+
+    <!-- Incidents -->
+    <section id="incidents" class="section hidden">
+      <h2>Incidents</h2>
+      <div id="incidents-list" class="result"></div>
+    </section>
+
+    <!-- Kill Switch -->
+    <section id="kill-switch" class="section hidden">
+      <h2>Kill Switch</h2>
+      <div>
+        <label>Run ID:</label>
+        <input type="text" id="ks-run-id" />
+        <label>Reason:</label>
+        <input type="text" id="ks-reason" value="incident_detected" />
+        <button onclick="triggerKillSwitch()">Trigger Kill Switch</button>
+      </div>
+      <div id="ks-result" class="result"></div>
+
+      <div style="margin-top: 1rem;">
+        <label>Tool to Disable:</label>
+        <input type="text" id="disable-tool-name" />
+        <button onclick="disableTool()">Disable Tool (Fail-Closed)</button>
+      </div>
+      <div id="disable-result" class="result"></div>
+
+      <div style="margin-top: 1rem;">
+        <button onclick="listKillSwitches()">List Kill Switches</button>
+      </div>
+      <div id="ks-list" class="result"></div>
+    </section>
+
+    <!-- Recover -->
+    <section id="recover" class="section hidden">
+      <h2>Recover — Compensating Actions</h2>
+      <div>
+        <label>Incident ID:</label>
+        <input type="text" id="recover-incident-id" />
+        <label>Action:</label>
+        <input type="text" id="recover-action" value="Manual compensation for affected data" />
+        <button onclick="createCompensatingAction()">Create Compensating Action</button>
+      </div>
+      <div id="recover-result" class="result"></div>
+
+      <div style="margin-top: 1rem;">
+        <button onclick="listCompensatingActions()">List Compensating Actions</button>
+      </div>
+      <div id="recover-list" class="result"></div>
+
+      <div style="margin-top: 1rem;">
+        <h3>Staged Canary Re-enable</h3>
+        <button onclick="canaryReenable()">Generate Canary Re-enable Plan</button>
+        <div id="canary-plan" class="result"></div>
+      </div>
+    </section>
+
+    <!-- Learn -->
+    <section id="learn" class="section hidden">
+      <h2>Learn — Promote Regression Fixture</h2>
+      <div>
+        <label>Incident ID:</label>
+        <input type="text" id="learn-incident-id" />
+        <label>Fixture path:</label>
+        <input type="text" id="learn-fixture-path" value="fixtures/regression/incident-fixture.jsonl" />
+        <button onclick="promoteFixture()">Promote to Regression Fixture</button>
+      </div>
+      <div id="learn-result" class="result"></div>
+
+      <div style="margin-top: 1rem;">
+        <button onclick="listFixtures()">List Regression Fixtures</button>
+      </div>
+      <div id="learn-list" class="result"></div>
+    </section>
+  </main>
+
+  <footer class="about">
+    <h3>About AaronWiseAI</h3>
+    <p>AaronWiseAI builds practical, open-source tools for AI agents and developers, online and offline. Visit https://aaronwiseai.com/</p>
+    <p class="footer">Part of the AaronWiseAI open-source tool collection — https://aaronwiseai.com/</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

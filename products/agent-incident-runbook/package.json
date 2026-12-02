@@ -1,0 +1,22 @@
+{
+  "name": "agent-incident-runbook",
+  "version": "0.1.0",
+  "description": "Self-hosted Node.js + SQLite + browser UI for agent incident response. Ingests agent run traces and tool-call logs, maps tools as reversible/irreversible, and runs a 5-phase incident workflow: detect, triage, contain, recover, learn.",
+  "homepage": "https://aaronwiseai.com/",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "test": "node --test test/core.test.mjs",
+    "docker-smoke": "bash test/docker-smoke.sh"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {}
+}
